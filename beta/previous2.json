@@ -1,0 +1,16 @@
+{
+ "version": "1.0.48",
+ "built": 1797475153,
+ "notes": "- The league tag at the side: the sport's ball above and below the letters, the same ball as the divider.",
+ "firmware": {
+  "file": "tally-firmware-1.0.48.bin",
+  "size": 3606368,
+  "sha256": "4e3bf81791513dbc9db2198a68ce9ea8b41856909a650ff7cb521d036308561d"
+ },
+ "files": {
+  "file": "tally-files-1.0.48.pack",
+  "size": 885599,
+  "sha256": "a4a346e8419c41148a09132694c3e6660bcea9eacce2a5c5497cf5a93b2bf681"
+ },
+ "signature": "MEUCIH6OH95js4TWQFsxNp3Xert11IWycdU71Bv08k5UlVCWAiEAid0WYYiB4QFLlAYd6aqr87p2krUJMtIc76hj9+L6Ji4="
+}

@@ -1,0 +1,16 @@
+{
+ "version": "1.0.50",
+ "built": 1797558318,
+ "notes": "- Setting up: a factory reset keeps the board's panel count; the panel step shows each panel's number; the setup network's password in big letters; brightness 50 to start; compact cards with two panels.\n- The Big East in college basketball, women's basketball, volleyball and baseball.",
+ "firmware": {
+  "file": "tally-firmware-1.0.50.bin",
+  "size": 3610224,
+  "sha256": "d3b2eb0322b05079cefa47721349004f2e887026201065cf49edacd0f067bd03"
+ },
+ "files": {
+  "file": "tally-files-1.0.50.pack",
+  "size": 885067,
+  "sha256": "cdb9fb7200c65016e905993151b85f6cf5cc27e049110dc849d68c6abc34ad3a"
+ },
+ "signature": "MEYCIQD16QLYWO/g/BhlGV1v7onr6GPV/b5nHWP8d+60/y/10wIhAJzTRVrdmvLHEnvb6S0ojLJOF210KDQyOE8nXl7UcQUG"
+}

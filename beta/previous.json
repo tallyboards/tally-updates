@@ -1,0 +1,16 @@
+{
+ "version": "1.0.49",
+ "built": 1797553436,
+ "notes": "- The pinned team's column shows the half hour before its game.\n- Team packs: up to six on a board, keeping room on its drive for updates.",
+ "firmware": {
+  "file": "tally-firmware-1.0.49.bin",
+  "size": 3608208,
+  "sha256": "d22d31ab92e2e77af2182f2ee33935d130c84ef21d501bf7fd12cecad704897c"
+ },
+ "files": {
+  "file": "tally-files-1.0.49.pack",
+  "size": 885744,
+  "sha256": "4ab708761b0a67512ab5fb78e41ee098dc975d14ba1e38d3591c24f561972a56"
+ },
+ "signature": "MEUCIFwDmO5kefVh3i48PVaM3rW3JIbp8FYSj6BadqXSVij8AiEAu574vMboCK7IG0LtHQsIt74DXqsu10hIo5As1Pd8oFY="
+}
