@@ -1,0 +1,16 @@
+{
+ "version": "1.0.54",
+ "built": 1798037655,
+ "notes": "- Setting up: Tally tries your Wi-Fi before saving it, says right away if the password's wrong, and shows its address before your phone leaves the setup network.\n- The setup page finds the networks nearby more reliably.",
+ "firmware": {
+  "file": "tally-firmware-1.0.54.bin",
+  "size": 3617408,
+  "sha256": "c154217cc4dfca302e150be2109539a6d36c03fe1e103ea91e5890453cc52a7c"
+ },
+ "files": {
+  "file": "tally-files-1.0.54.pack",
+  "size": 888743,
+  "sha256": "416eedca3236e33235dc310b52c5df7e353729fbecd435abcf7ff7b7db8d1ec8"
+ },
+ "signature": "MEUCIGKAhpVi2N1BjVLwAQqVhmfdxT4ffcgzq85oGv09Qx6XAiEAhXFmg611mISPwy3IaomWi0iQ7JctPNJokWAmEtkzQO0="
+}

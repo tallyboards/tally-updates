@@ -1,0 +1,16 @@
+{
+ "version": "1.0.56",
+ "built": 1798044857,
+ "notes": "- The scenes say your teams' next game even when it's more than a week off, not NO GAMES TODAY.",
+ "firmware": {
+  "file": "tally-firmware-1.0.56.bin",
+  "size": 3619952,
+  "sha256": "1729f0eba32f8215bfe4c57f9f775f3e975099f6d7f981343f9780ec2b3a7cb6"
+ },
+ "files": {
+  "file": "tally-files-1.0.56.pack",
+  "size": 888742,
+  "sha256": "bd6c90ee19ee9d0b55a80facd77c57cb7e66577034270b3f2374c256b196df84"
+ },
+ "signature": "MEUCIQDwyqF2gJhrt0NFuMuHGlbbj6BDDrpFsRW2TrcQVRHcpQIgUDMuskZn/proGWz8CzzkH0ygNUL83NWgVrEN5bGTKmE="
+}

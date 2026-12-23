@@ -1,0 +1,16 @@
+{
+ "version": "1.0.55",
+ "built": 1798038551,
+ "notes": "- Updates that change many files at once install in parts when the board's drive is tight.",
+ "firmware": {
+  "file": "tally-firmware-1.0.55.bin",
+  "size": 3618896,
+  "sha256": "3f464494c3953dc33c41c5ae0f11092e5ee695d9df1068756cab5212f7e85496"
+ },
+ "files": {
+  "file": "tally-files-1.0.55.pack",
+  "size": 888743,
+  "sha256": "c57eb9f14442d695381a83c0a838517b08c02eaf898ee2a19b1ad21f72be2108"
+ },
+ "signature": "MEUCIQDWZ4In08KFoyKNSNb7nWB7hi3gaki3g6BUffvrL8wp6AIgLo3KDPqaehwaMSA6VSg3zfgiaHTpgBSguo74zrKdKSA="
+}
