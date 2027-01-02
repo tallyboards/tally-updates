@@ -1,0 +1,16 @@
+{
+ "version": "1.0.69",
+ "built": 1798763116,
+ "notes": "Fixes a game watched on one panel showing on both panels while a pinned team plays: the pinned team's game is beside it again, at the same size.",
+ "firmware": {
+  "file": "tally-firmware-1.0.69.bin",
+  "size": 3723280,
+  "sha256": "7d1dd3f0f10a2a19abbdafb63fe4d0a1d43373d3719a711c927f51072f5d803b"
+ },
+ "files": {
+  "file": "tally-files-1.0.69.pack",
+  "size": 886198,
+  "sha256": "10bbb898d0686ab58c58703bdb6d55d7bfb335cdf0ea8d020508f23675471cb4"
+ },
+ "signature": "MEUCIQDm7QdC1ANgSCqqhGlMv7COfzRr+zHmssRpYx9wL7n7ggIgf+jpghNIwaOV+M13EBpGYq+OdBqhhNsiF38K1LxNyHQ="
+}

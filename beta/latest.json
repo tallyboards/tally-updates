@@ -1,0 +1,16 @@
+{
+ "version": "1.1.0",
+ "built": 1798850780,
+ "notes": "- The NFL playoff bracket updates again, and a download that fails no longer retries every minute\n- Long web addresses are no longer cut short, for traffic times, rain soon and place names",
+ "firmware": {
+  "file": "tally-firmware-1.1.0.bin",
+  "size": 3736576,
+  "sha256": "66376876bb37619ad3e0cfbd388dcd3a6c3ab64ee4dd41bd37d27a9e3997ad34"
+ },
+ "files": {
+  "file": "tally-files-1.1.0.pack",
+  "size": 886205,
+  "sha256": "772632f5ad0629eb6bed0e695eb9b702a8e5ce5995bd347440eb1b0a447366eb"
+ },
+ "signature": "MEYCIQD4cwzxbyw6Xm5naU9OEvPfFtg6QLI/spg30g2ZcbLCIAIhANq1XTNx835Yi1tupqLfcHCoG0ZaQIO+UycKSesr9AAU"
+}

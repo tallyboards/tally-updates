@@ -1,0 +1,16 @@
+{
+ "version": "1.0.70",
+ "built": 1798780135,
+ "notes": "Hockey shots and power plays now sit in the middle, under the clock. Halftime and final stats now work for every sport and any game you watch, with hockey stats at each intermission. A watched game stops being watched once it's over.",
+ "firmware": {
+  "file": "tally-firmware-1.0.70.bin",
+  "size": 3736432,
+  "sha256": "083c04f4c6f9314d4a6e8e7cfd2aeebeb837d501ae1eba9eb980646b544a32a9"
+ },
+ "files": {
+  "file": "tally-files-1.0.70.pack",
+  "size": 886206,
+  "sha256": "5b2d7df04a7fda359db0878dab74d65b0872047121aa3fa9fe06c3f37c24e98c"
+ },
+ "signature": "MEQCIFBRwRYqWql2yZ8RmyKfYZIOeUfMZpg4KoN5HJME5Up+AiARSXeiNFa54e9sxf0OSG6Ly+DyWtEkqr8lfHWchApwAQ=="
+}
